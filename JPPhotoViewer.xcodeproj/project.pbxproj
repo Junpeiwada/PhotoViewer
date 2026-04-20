@@ -3,362 +3,446 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 46;
+	objectVersion = 77;
 	objects = {
 
 /* Begin PBXBuildFile section */
-		4AB1D91E53EC8983ED3B30FE /* libPods-JPPhotoViewer.a in Frameworks */ = {isa = PBXBuildFile; fileRef = C41C6D7B4E1DD8365E8AE64B /* libPods-JPPhotoViewer.a */; };
-		EE2B63851CF7605300B6E33A /* SettingsVC.m in Sources */ = {isa = PBXBuildFile; fileRef = EE2B63841CF7605300B6E33A /* SettingsVC.m */; };
-		EE38A25B1EA9988300551898 /* CollectionHeader.xib in Resources */ = {isa = PBXBuildFile; fileRef = EE38A25A1EA9988300551898 /* CollectionHeader.xib */; };
-		EE38A25E1EA998F600551898 /* CollectionReusableHeaderView.m in Sources */ = {isa = PBXBuildFile; fileRef = EE38A25D1EA998F600551898 /* CollectionReusableHeaderView.m */; };
-		EE4B6D791EC5ABB20034973E /* Nob@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = EE4B6D781EC5ABB20034973E /* Nob@2x.png */; };
-		EE4E42A01EAAFCA90036372C /* JPNYTPhotosViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = EE4E429F1EAAFCA90036372C /* JPNYTPhotosViewController.m */; };
-		EE58AC461CE1ADA000990B55 /* JPPhotoCollectionViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = EE58AC431CE1ADA000990B55 /* JPPhotoCollectionViewController.m */; };
-		EE58AC471CE1ADA000990B55 /* JPPhotoModel.m in Sources */ = {isa = PBXBuildFile; fileRef = EE58AC451CE1ADA000990B55 /* JPPhotoModel.m */; };
-		EE58AC4C1CE1ADAB00990B55 /* CHTCollectionViewWaterfallLayout.m in Sources */ = {isa = PBXBuildFile; fileRef = EE58AC491CE1ADAB00990B55 /* CHTCollectionViewWaterfallLayout.m */; };
-		EE58AC4D1CE1ADAB00990B55 /* JPPhoto.m in Sources */ = {isa = PBXBuildFile; fileRef = EE58AC4B1CE1ADAB00990B55 /* JPPhoto.m */; };
-		EE6A03DA1CE176A50077B7DF /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = EE6A03D91CE176A50077B7DF /* main.m */; };
-		EE6A03DD1CE176A50077B7DF /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = EE6A03DC1CE176A50077B7DF /* AppDelegate.m */; };
-		EE6A03E01CE176A50077B7DF /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = EE6A03DF1CE176A50077B7DF /* ViewController.m */; };
-		EE6A03E31CE176A50077B7DF /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = EE6A03E11CE176A50077B7DF /* Main.storyboard */; };
-		EE6A03E51CE176A50077B7DF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EE6A03E41CE176A50077B7DF /* Assets.xcassets */; };
-		EE6A03E81CE176A50077B7DF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = EE6A03E61CE176A50077B7DF /* LaunchScreen.storyboard */; };
-		EE9DF31A1DB9CE6E0007AE6C /* JPPath.m in Sources */ = {isa = PBXBuildFile; fileRef = EE9DF3191DB9CE6E0007AE6C /* JPPath.m */; };
-		EEA912BC1D1666CA007FC163 /* JPPhotoCollectionViewCell.m in Sources */ = {isa = PBXBuildFile; fileRef = EEA912BB1D1666CA007FC163 /* JPPhotoCollectionViewCell.m */; };
-		EECD5C211CF90B5200527B2B /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = EECD5C201CF90B5200527B2B /* Security.framework */; };
-		EEEF0DE61EC3DC89001F4A7B /* Transparent.png in Resources */ = {isa = PBXBuildFile; fileRef = EEEF0DE51EC3DC89001F4A7B /* Transparent.png */; };
+		23185FE78B5515040C7EBA5B /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 1BB5188F7A9E1455B91310B2 /* SceneDelegate.m */; };
+		25A2244D531A4179CFA2A6AF /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = B28BB3024E77D58389E44786 /* Main.storyboard */; };
+		2A729836F69762104BE55228 /* NYTPhotoCaptionView.m in Sources */ = {isa = PBXBuildFile; fileRef = A5EA2FA4FFBDBD2A9B360038 /* NYTPhotoCaptionView.m */; };
+		3A11FE778223DE416AD95DE0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 573E739D547995DB3ADA95E7 /* Assets.xcassets */; };
+		3C1F24385FD59386934DA0D6 /* JPPath.m in Sources */ = {isa = PBXBuildFile; fileRef = 0C2D84FA8728A04721F0B89D /* JPPath.m */; };
+		40FBFB7D9356A9AF8BDE2919 /* NYTPhotoTransitionController.m in Sources */ = {isa = PBXBuildFile; fileRef = 41F6997D1952420213685F43 /* NYTPhotoTransitionController.m */; };
+		4580A70D5B7E72A345E28482 /* SettingsVC.m in Sources */ = {isa = PBXBuildFile; fileRef = AF1178A0B317A50B41B78A89 /* SettingsVC.m */; };
+		49523BD31C6C0E1773494875 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 24C312C1C1AA068013C9EFDC /* main.m */; };
+		4C6533AC4382115BEC19645E /* NYTPhotoTransitionAnimator.m in Sources */ = {isa = PBXBuildFile; fileRef = 56A5D59CCE58AAF7EDFACD86 /* NYTPhotoTransitionAnimator.m */; };
+		4C933510FF6EEDBE8E86DD8E /* NYTScalingImageView.m in Sources */ = {isa = PBXBuildFile; fileRef = C95B883167F597A56C6DD383 /* NYTScalingImageView.m */; };
+		4E978F5D56F760414554DAB8 /* NYTPhotosViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 7FAA9A7FAED5C7DD0769AA70 /* NYTPhotosViewController.m */; };
+		553E257CAF53D098F9252410 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C39F967A01904B9724E41069 /* LaunchScreen.storyboard */; };
+		573EE4A3B4754FF67F0A0E1A /* NJKScrollFullScreen.m in Sources */ = {isa = PBXBuildFile; fileRef = 1BF200BAE22EF57584429477 /* NJKScrollFullScreen.m */; };
+		575E2B64BB5F660F063225BF /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FFF6476B1C89839A9F32629C /* Security.framework */; };
+		6888FCAAF6C6C94BB9A2DCFD /* NYTPhotoViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 6D9AFC762F6BE9BD5D2E6648 /* NYTPhotoViewController.m */; };
+		6A7E787A5A8AD389F614B756 /* FLAnimatedImageView.m in Sources */ = {isa = PBXBuildFile; fileRef = F227944F6981D8A735B50D52 /* FLAnimatedImageView.m */; };
+		75AB76891E31855F7C45932E /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = A06B97382B487D8E0AF781AA /* AppDelegate.m */; };
+		799E0FC544FEEE68F57AA3BF /* JPPhotoCollectionViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 85BA5488B84A3C0A17AFD066 /* JPPhotoCollectionViewController.m */; };
+		7C54F01D423703E747B0B7AC /* SVRadialGradientLayer.m in Sources */ = {isa = PBXBuildFile; fileRef = 79916B8FD6363D9F07FD07BD /* SVRadialGradientLayer.m */; };
+		83EC4167B0155585BB668ACD /* Nob@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 06FD31AE58DCA3153F2AC17B /* Nob@2x.png */; };
+		8D53E0AF65BB7D729C4FF854 /* CHTCollectionViewWaterfallLayout.m in Sources */ = {isa = PBXBuildFile; fileRef = 759B739DE4C2F19358A7DA21 /* CHTCollectionViewWaterfallLayout.m */; };
+		9DC3C2DB2D7605892FCE961A /* SVIndefiniteAnimatedView.m in Sources */ = {isa = PBXBuildFile; fileRef = 25D07FB4907892DEA6183ACC /* SVIndefiniteAnimatedView.m */; };
+		A8168019D9581649722D3E29 /* FLAnimatedImage.m in Sources */ = {isa = PBXBuildFile; fileRef = 9ACF7472E5B4169AC6930E58 /* FLAnimatedImage.m */; };
+		A9FCB5F08C0DED62DC515119 /* JPPhoto.m in Sources */ = {isa = PBXBuildFile; fileRef = EDF4C578BE5CCAFFC052D1A4 /* JPPhoto.m */; };
+		AB6F471E73F0ED0EA9C844F9 /* JPPhotoModel.m in Sources */ = {isa = PBXBuildFile; fileRef = 8C0DD46249DB1D479524741E /* JPPhotoModel.m */; };
+		BBBFC82666448D0D08094436 /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 01DD4AC640B765FCD4C39E2D /* ViewController.m */; };
+		C1695DC920C398149EE88F7F /* Transparent.png in Resources */ = {isa = PBXBuildFile; fileRef = 6FE8707ED76E52C57E5555A8 /* Transparent.png */; };
+		C3B6A706E2BF3DF200BF19A3 /* CollectionHeader.xib in Resources */ = {isa = PBXBuildFile; fileRef = ADBB3F7FAF01ECA0C8E86CDE /* CollectionHeader.xib */; };
+		CD3D7E908D7C211A6A37E839 /* NYTPhotosDataSource.m in Sources */ = {isa = PBXBuildFile; fileRef = 22120F1720DE44E9EF5F8B08 /* NYTPhotosDataSource.m */; };
+		D1134F9703667596CC9FBFC7 /* SVProgressHUD.m in Sources */ = {isa = PBXBuildFile; fileRef = 0212617A79268D83CEC492B5 /* SVProgressHUD.m */; };
+		DBB1614A07E21E4A0D266D71 /* CollectionReusableHeaderView.m in Sources */ = {isa = PBXBuildFile; fileRef = BA8DDF28DFDEEDB18E1C5CAE /* CollectionReusableHeaderView.m */; };
+		E9A902C4ECFBF37445EB6D1B /* JPNYTPhotosViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A66C05627A102675F4FDBF06 /* JPNYTPhotosViewController.m */; };
+		EA7F11DB9FAF20E85D111169 /* UIViewController+NJKFullScreenSupport.m in Sources */ = {isa = PBXBuildFile; fileRef = 694F8D52A44F2D808430D205 /* UIViewController+NJKFullScreenSupport.m */; };
+		EEA71D345260E302A30B5BC5 /* SVProgressAnimatedView.m in Sources */ = {isa = PBXBuildFile; fileRef = 3D4C4C8EA3070390DCFCBF25 /* SVProgressAnimatedView.m */; };
+		F243B34EB8BD0E21C392A06A /* JPPhotoCollectionViewCell.m in Sources */ = {isa = PBXBuildFile; fileRef = FEA000E047DDE40CE6E09CE2 /* JPPhotoCollectionViewCell.m */; };
+		F2E8B6EB45938299827FF106 /* NYTPhotoDismissalInteractionController.m in Sources */ = {isa = PBXBuildFile; fileRef = 50971BEE98D1490A882989F7 /* NYTPhotoDismissalInteractionController.m */; };
+		F3C23B6811B5DABE044F9728 /* SVProgressHUD.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 1273690F69E66EE7B838E4C7 /* SVProgressHUD.bundle */; };
+		F61FC49CB7F3165FC3B04C99 /* NYTPhotosOverlayView.m in Sources */ = {isa = PBXBuildFile; fileRef = 8C8173F7217D8715DED41890 /* NYTPhotosOverlayView.m */; };
+		F6B2E292A238F44A712033DB /* JPPasscodeViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = C330ABA7C0A14CF88D08AC67 /* JPPasscodeViewController.m */; };
+		FA1B7433F9B410B422E21052 /* NSBundle+NYTPhotoViewer.m in Sources */ = {isa = PBXBuildFile; fileRef = 14A27445D1AE97050747B144 /* NSBundle+NYTPhotoViewer.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		33B8621531949CA448CEDEE7 /* Pods-JPPhotoViewer.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JPPhotoViewer.debug.xcconfig"; path = "Pods/Target Support Files/Pods-JPPhotoViewer/Pods-JPPhotoViewer.debug.xcconfig"; sourceTree = "<group>"; };
-		85271CD2D8A2F184C05DCA4B /* Pods-JPPhotoViewer.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JPPhotoViewer.release.xcconfig"; path = "Pods/Target Support Files/Pods-JPPhotoViewer/Pods-JPPhotoViewer.release.xcconfig"; sourceTree = "<group>"; };
-		C41C6D7B4E1DD8365E8AE64B /* libPods-JPPhotoViewer.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-JPPhotoViewer.a"; sourceTree = BUILT_PRODUCTS_DIR; };
-		EE2B63831CF7605300B6E33A /* SettingsVC.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SettingsVC.h; sourceTree = "<group>"; };
-		EE2B63841CF7605300B6E33A /* SettingsVC.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SettingsVC.m; sourceTree = "<group>"; };
-		EE38A25A1EA9988300551898 /* CollectionHeader.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = CollectionHeader.xib; sourceTree = "<group>"; };
-		EE38A25C1EA998F600551898 /* CollectionReusableHeaderView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CollectionReusableHeaderView.h; sourceTree = "<group>"; };
-		EE38A25D1EA998F600551898 /* CollectionReusableHeaderView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CollectionReusableHeaderView.m; sourceTree = "<group>"; };
-		EE4B6D781EC5ABB20034973E /* Nob@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Nob@2x.png"; sourceTree = "<group>"; };
-		EE4E429E1EAAFCA90036372C /* JPNYTPhotosViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = JPNYTPhotosViewController.h; sourceTree = "<group>"; };
-		EE4E429F1EAAFCA90036372C /* JPNYTPhotosViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = JPNYTPhotosViewController.m; sourceTree = "<group>"; };
-		EE58AC421CE1ADA000990B55 /* JPPhotoCollectionViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = JPPhotoCollectionViewController.h; sourceTree = "<group>"; };
-		EE58AC431CE1ADA000990B55 /* JPPhotoCollectionViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = JPPhotoCollectionViewController.m; sourceTree = "<group>"; };
-		EE58AC441CE1ADA000990B55 /* JPPhotoModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = JPPhotoModel.h; sourceTree = "<group>"; };
-		EE58AC451CE1ADA000990B55 /* JPPhotoModel.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = JPPhotoModel.m; sourceTree = "<group>"; };
-		EE58AC481CE1ADAB00990B55 /* CHTCollectionViewWaterfallLayout.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CHTCollectionViewWaterfallLayout.h; sourceTree = "<group>"; };
-		EE58AC491CE1ADAB00990B55 /* CHTCollectionViewWaterfallLayout.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CHTCollectionViewWaterfallLayout.m; sourceTree = "<group>"; };
-		EE58AC4A1CE1ADAB00990B55 /* JPPhoto.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = JPPhoto.h; sourceTree = "<group>"; };
-		EE58AC4B1CE1ADAB00990B55 /* JPPhoto.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = JPPhoto.m; sourceTree = "<group>"; };
-		EE6A03D51CE176A50077B7DF /* JPPhotoViewer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = JPPhotoViewer.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		EE6A03D91CE176A50077B7DF /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
-		EE6A03DB1CE176A50077B7DF /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
-		EE6A03DC1CE176A50077B7DF /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
-		EE6A03DE1CE176A50077B7DF /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
-		EE6A03DF1CE176A50077B7DF /* ViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
-		EE6A03E21CE176A50077B7DF /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
-		EE6A03E41CE176A50077B7DF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		EE6A03E71CE176A50077B7DF /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
-		EE6A03E91CE176A50077B7DF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		EE9DF3181DB9CE6E0007AE6C /* JPPath.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = JPPath.h; sourceTree = "<group>"; };
-		EE9DF3191DB9CE6E0007AE6C /* JPPath.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = JPPath.m; sourceTree = "<group>"; };
-		EEA912BA1D1666CA007FC163 /* JPPhotoCollectionViewCell.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = JPPhotoCollectionViewCell.h; sourceTree = "<group>"; };
-		EEA912BB1D1666CA007FC163 /* JPPhotoCollectionViewCell.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = JPPhotoCollectionViewCell.m; sourceTree = "<group>"; };
-		EECD5C201CF90B5200527B2B /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
-		EEEF0DE51EC3DC89001F4A7B /* Transparent.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Transparent.png; sourceTree = "<group>"; };
+		01DD4AC640B765FCD4C39E2D /* ViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
+		0212617A79268D83CEC492B5 /* SVProgressHUD.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SVProgressHUD.m; sourceTree = "<group>"; };
+		02FA97B71B7C1477ABF30EE5 /* UIViewController+NJKFullScreenSupport.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "UIViewController+NJKFullScreenSupport.h"; sourceTree = "<group>"; };
+		06FD31AE58DCA3153F2AC17B /* Nob@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Nob@2x.png"; sourceTree = "<group>"; };
+		07B786B4C11C27BA3E0AB529 /* NYTScalingImageView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NYTScalingImageView.h; sourceTree = "<group>"; };
+		0C2D84FA8728A04721F0B89D /* JPPath.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = JPPath.m; sourceTree = "<group>"; };
+		1273690F69E66EE7B838E4C7 /* SVProgressHUD.bundle */ = {isa = PBXFileReference; lastKnownFileType = wrapper.cfbundle; path = SVProgressHUD.bundle; sourceTree = "<group>"; };
+		14A27445D1AE97050747B144 /* NSBundle+NYTPhotoViewer.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "NSBundle+NYTPhotoViewer.m"; sourceTree = "<group>"; };
+		157B73BD7039A22903090961 /* FLAnimatedImage.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = FLAnimatedImage.h; sourceTree = "<group>"; };
+		1BB5188F7A9E1455B91310B2 /* SceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
+		1BC66A06FD9C10DA150CC05D /* JPPasscodeViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = JPPasscodeViewController.h; sourceTree = "<group>"; };
+		1BF200BAE22EF57584429477 /* NJKScrollFullScreen.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJKScrollFullScreen.m; sourceTree = "<group>"; };
+		22120F1720DE44E9EF5F8B08 /* NYTPhotosDataSource.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NYTPhotosDataSource.m; sourceTree = "<group>"; };
+		24C312C1C1AA068013C9EFDC /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		24F4AC043794AB70E8921B17 /* NSBundle+NYTPhotoViewer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "NSBundle+NYTPhotoViewer.h"; sourceTree = "<group>"; };
+		25D07FB4907892DEA6183ACC /* SVIndefiniteAnimatedView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SVIndefiniteAnimatedView.m; sourceTree = "<group>"; };
+		38222162E6500B1233E62E65 /* NYTPhotosViewControllerDataSource.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NYTPhotosViewControllerDataSource.h; sourceTree = "<group>"; };
+		39D76696EC86BF4DDD057CD5 /* NYTPhotoCaptionView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NYTPhotoCaptionView.h; sourceTree = "<group>"; };
+		3D4C4C8EA3070390DCFCBF25 /* SVProgressAnimatedView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SVProgressAnimatedView.m; sourceTree = "<group>"; };
+		3D76A665312760200204128A /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
+		3E49361C8104D0AA7F50B256 /* NYTPhotoTransitionController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NYTPhotoTransitionController.h; sourceTree = "<group>"; };
+		3E58E743C746309BB86C914F /* SVIndefiniteAnimatedView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SVIndefiniteAnimatedView.h; sourceTree = "<group>"; };
+		41F6997D1952420213685F43 /* NYTPhotoTransitionController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NYTPhotoTransitionController.m; sourceTree = "<group>"; };
+		47830D80E2E0C5A84922312D /* NYTPhotoTransitionAnimator.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NYTPhotoTransitionAnimator.h; sourceTree = "<group>"; };
+		50971BEE98D1490A882989F7 /* NYTPhotoDismissalInteractionController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NYTPhotoDismissalInteractionController.m; sourceTree = "<group>"; };
+		56A5D59CCE58AAF7EDFACD86 /* NYTPhotoTransitionAnimator.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NYTPhotoTransitionAnimator.m; sourceTree = "<group>"; };
+		573E739D547995DB3ADA95E7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5C8E23C10455CE21007F734A /* CollectionReusableHeaderView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CollectionReusableHeaderView.h; sourceTree = "<group>"; };
+		5E9273F22A932F9DB29B6B79 /* SVProgressHUD.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SVProgressHUD.h; sourceTree = "<group>"; };
+		645D4C0B9DB2F276C9F6BCB0 /* JPPhotoModel.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = JPPhotoModel.h; sourceTree = "<group>"; };
+		6549106C7ADC4E820669291B /* NYTPhotoContainer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NYTPhotoContainer.h; sourceTree = "<group>"; };
+		6923E87D7B24AB099FBEBECE /* JPPath.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = JPPath.h; sourceTree = "<group>"; };
+		694F8D52A44F2D808430D205 /* UIViewController+NJKFullScreenSupport.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "UIViewController+NJKFullScreenSupport.m"; sourceTree = "<group>"; };
+		6A332C8A18A29BE823CAA87D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		6B46989A0D338881867AAB2E /* NYTPhotoCaptionViewLayoutWidthHinting.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NYTPhotoCaptionViewLayoutWidthHinting.h; sourceTree = "<group>"; };
+		6D9AFC762F6BE9BD5D2E6648 /* NYTPhotoViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NYTPhotoViewController.m; sourceTree = "<group>"; };
+		6FE8707ED76E52C57E5555A8 /* Transparent.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Transparent.png; sourceTree = "<group>"; };
+		728A7CAA47DD7BF1F8EE9770 /* JPPhoto.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = JPPhoto.h; sourceTree = "<group>"; };
+		759B739DE4C2F19358A7DA21 /* CHTCollectionViewWaterfallLayout.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CHTCollectionViewWaterfallLayout.m; sourceTree = "<group>"; };
+		79916B8FD6363D9F07FD07BD /* SVRadialGradientLayer.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SVRadialGradientLayer.m; sourceTree = "<group>"; };
+		7FAA9A7FAED5C7DD0769AA70 /* NYTPhotosViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NYTPhotosViewController.m; sourceTree = "<group>"; };
+		85BA5488B84A3C0A17AFD066 /* JPPhotoCollectionViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = JPPhotoCollectionViewController.m; sourceTree = "<group>"; };
+		8735F645308B807DB34A56EE /* SettingsVC.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SettingsVC.h; sourceTree = "<group>"; };
+		8C0DD46249DB1D479524741E /* JPPhotoModel.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = JPPhotoModel.m; sourceTree = "<group>"; };
+		8C8173F7217D8715DED41890 /* NYTPhotosOverlayView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NYTPhotosOverlayView.m; sourceTree = "<group>"; };
+		92181922C8A385DF568E1BE6 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		9729AE060F032C05F5323506 /* SceneDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
+		97FC67334898DA2AE53E59F4 /* JPPhotoCollectionViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = JPPhotoCollectionViewController.h; sourceTree = "<group>"; };
+		9ACF7472E5B4169AC6930E58 /* FLAnimatedImage.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = FLAnimatedImage.m; sourceTree = "<group>"; };
+		9C9D42B5E90F55DE4329D25C /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		9CEBDA0563A6F60B2358DDDF /* NYTPhotosDataSource.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NYTPhotosDataSource.h; sourceTree = "<group>"; };
+		A06B97382B487D8E0AF781AA /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		A5EA2FA4FFBDBD2A9B360038 /* NYTPhotoCaptionView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NYTPhotoCaptionView.m; sourceTree = "<group>"; };
+		A66C05627A102675F4FDBF06 /* JPNYTPhotosViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = JPNYTPhotosViewController.m; sourceTree = "<group>"; };
+		A6C92600E5AD4F4F736D6506 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		AD868C5035A3629F791BB699 /* NYTPhotoViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NYTPhotoViewController.h; sourceTree = "<group>"; };
+		ADBB3F7FAF01ECA0C8E86CDE /* CollectionHeader.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = CollectionHeader.xib; sourceTree = "<group>"; };
+		AF1178A0B317A50B41B78A89 /* SettingsVC.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SettingsVC.m; sourceTree = "<group>"; };
+		B13E0939ED90E37E73FFA5EE /* NYTPhotosOverlayView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NYTPhotosOverlayView.h; sourceTree = "<group>"; };
+		B2F6202E090F19B90D11937B /* FLAnimatedImageView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = FLAnimatedImageView.h; sourceTree = "<group>"; };
+		B73FEA9130DA14708E47C3B5 /* NYTPhotosViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NYTPhotosViewController.h; sourceTree = "<group>"; };
+		B7F4F74C98F86DB1A549CAB3 /* SVProgressAnimatedView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SVProgressAnimatedView.h; sourceTree = "<group>"; };
+		BA8DDF28DFDEEDB18E1C5CAE /* CollectionReusableHeaderView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CollectionReusableHeaderView.m; sourceTree = "<group>"; };
+		BB178F3A8CD6EA3F04E4106A /* JPNYTPhotosViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = JPNYTPhotosViewController.h; sourceTree = "<group>"; };
+		BC20557AF966F23FBEC11740 /* NJKScrollFullScreen.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJKScrollFullScreen.h; sourceTree = "<group>"; };
+		C330ABA7C0A14CF88D08AC67 /* JPPasscodeViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = JPPasscodeViewController.m; sourceTree = "<group>"; };
+		C95B883167F597A56C6DD383 /* NYTScalingImageView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NYTScalingImageView.m; sourceTree = "<group>"; };
+		D40E881602791934F0314E94 /* CHTCollectionViewWaterfallLayout.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CHTCollectionViewWaterfallLayout.h; sourceTree = "<group>"; };
+		D5722F8897C4ED9F6293F771 /* SVRadialGradientLayer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SVRadialGradientLayer.h; sourceTree = "<group>"; };
+		E9B9D98E920DF2D36DCF5192 /* NYTPhotoDismissalInteractionController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NYTPhotoDismissalInteractionController.h; sourceTree = "<group>"; };
+		EDF4C578BE5CCAFFC052D1A4 /* JPPhoto.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = JPPhoto.m; sourceTree = "<group>"; };
+		F227944F6981D8A735B50D52 /* FLAnimatedImageView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = FLAnimatedImageView.m; sourceTree = "<group>"; };
+		F82950BD2FBD44A9A9ADF597 /* JPPhotoViewer.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = JPPhotoViewer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F89ECF7B3EB75A5A7365BF04 /* NYTPhoto.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NYTPhoto.h; sourceTree = "<group>"; };
+		FA15F1B20C5ED19DF2CCD367 /* JPPhotoCollectionViewCell.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = JPPhotoCollectionViewCell.h; sourceTree = "<group>"; };
+		FEA000E047DDE40CE6E09CE2 /* JPPhotoCollectionViewCell.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = JPPhotoCollectionViewCell.m; sourceTree = "<group>"; };
+		FFF6476B1C89839A9F32629C /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		EE6A03D21CE176A50077B7DF /* Frameworks */ = {
+		F6423F115CBC6CB06B5FA251 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				EECD5C211CF90B5200527B2B /* Security.framework in Frameworks */,
-				4AB1D91E53EC8983ED3B30FE /* libPods-JPPhotoViewer.a in Frameworks */,
+				575E2B64BB5F660F063225BF /* Security.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		2ACB564CEA72717681B9DAAF /* Pods */ = {
+		0453F9F7858DA5F67DEB203D /* Resource Loading */ = {
 			isa = PBXGroup;
 			children = (
-				33B8621531949CA448CEDEE7 /* Pods-JPPhotoViewer.debug.xcconfig */,
-				85271CD2D8A2F184C05DCA4B /* Pods-JPPhotoViewer.release.xcconfig */,
+				24F4AC043794AB70E8921B17 /* NSBundle+NYTPhotoViewer.h */,
+				14A27445D1AE97050747B144 /* NSBundle+NYTPhotoViewer.m */,
 			);
-			name = Pods;
+			path = "Resource Loading";
 			sourceTree = "<group>";
 		};
-		D8FB5DAC14DCC55670F5A378 /* Frameworks */ = {
+		200BF2FD249CBB216EF87B71 /* JPPhotoViewer */ = {
 			isa = PBXGroup;
 			children = (
-				EECD5C201CF90B5200527B2B /* Security.framework */,
-				C41C6D7B4E1DD8365E8AE64B /* libPods-JPPhotoViewer.a */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		EE58AC501CE1CC9100990B55 /* UICollectionViewWaterfallLayout */ = {
-			isa = PBXGroup;
-			children = (
-				EE58AC481CE1ADAB00990B55 /* CHTCollectionViewWaterfallLayout.h */,
-				EE58AC491CE1ADAB00990B55 /* CHTCollectionViewWaterfallLayout.m */,
-			);
-			name = UICollectionViewWaterfallLayout;
-			sourceTree = "<group>";
-		};
-		EE6A03CC1CE176A50077B7DF = {
-			isa = PBXGroup;
-			children = (
-				EE6A03D71CE176A50077B7DF /* JPPhotoViewer */,
-				EE6A03D61CE176A50077B7DF /* Products */,
-				2ACB564CEA72717681B9DAAF /* Pods */,
-				D8FB5DAC14DCC55670F5A378 /* Frameworks */,
-			);
-			sourceTree = "<group>";
-		};
-		EE6A03D61CE176A50077B7DF /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				EE6A03D51CE176A50077B7DF /* JPPhotoViewer.app */,
-			);
-			name = Products;
-			sourceTree = "<group>";
-		};
-		EE6A03D71CE176A50077B7DF /* JPPhotoViewer */ = {
-			isa = PBXGroup;
-			children = (
-				EEEF0DE41EC3DC89001F4A7B /* Image */,
-				EE58AC501CE1CC9100990B55 /* UICollectionViewWaterfallLayout */,
-				EE58AC4A1CE1ADAB00990B55 /* JPPhoto.h */,
-				EE58AC4B1CE1ADAB00990B55 /* JPPhoto.m */,
-				EE58AC441CE1ADA000990B55 /* JPPhotoModel.h */,
-				EE58AC451CE1ADA000990B55 /* JPPhotoModel.m */,
-				EE58AC421CE1ADA000990B55 /* JPPhotoCollectionViewController.h */,
-				EE58AC431CE1ADA000990B55 /* JPPhotoCollectionViewController.m */,
-				EEA912BA1D1666CA007FC163 /* JPPhotoCollectionViewCell.h */,
-				EEA912BB1D1666CA007FC163 /* JPPhotoCollectionViewCell.m */,
-				EE6A03DB1CE176A50077B7DF /* AppDelegate.h */,
-				EE6A03DC1CE176A50077B7DF /* AppDelegate.m */,
-				EE2B63831CF7605300B6E33A /* SettingsVC.h */,
-				EE2B63841CF7605300B6E33A /* SettingsVC.m */,
-				EE6A03DE1CE176A50077B7DF /* ViewController.h */,
-				EE6A03DF1CE176A50077B7DF /* ViewController.m */,
-				EE6A03E11CE176A50077B7DF /* Main.storyboard */,
-				EE6A03E61CE176A50077B7DF /* LaunchScreen.storyboard */,
-				EE6A03E41CE176A50077B7DF /* Assets.xcassets */,
-				EE6A03E91CE176A50077B7DF /* Info.plist */,
-				EE6A03D81CE176A50077B7DF /* Supporting Files */,
-				EE9DF3181DB9CE6E0007AE6C /* JPPath.h */,
-				EE9DF3191DB9CE6E0007AE6C /* JPPath.m */,
-				EE38A25A1EA9988300551898 /* CollectionHeader.xib */,
-				EE38A25C1EA998F600551898 /* CollectionReusableHeaderView.h */,
-				EE38A25D1EA998F600551898 /* CollectionReusableHeaderView.m */,
-				EE4E429E1EAAFCA90036372C /* JPNYTPhotosViewController.h */,
-				EE4E429F1EAAFCA90036372C /* JPNYTPhotosViewController.m */,
+				9C9D42B5E90F55DE4329D25C /* AppDelegate.h */,
+				A06B97382B487D8E0AF781AA /* AppDelegate.m */,
+				573E739D547995DB3ADA95E7 /* Assets.xcassets */,
+				D40E881602791934F0314E94 /* CHTCollectionViewWaterfallLayout.h */,
+				759B739DE4C2F19358A7DA21 /* CHTCollectionViewWaterfallLayout.m */,
+				ADBB3F7FAF01ECA0C8E86CDE /* CollectionHeader.xib */,
+				5C8E23C10455CE21007F734A /* CollectionReusableHeaderView.h */,
+				BA8DDF28DFDEEDB18E1C5CAE /* CollectionReusableHeaderView.m */,
+				6A332C8A18A29BE823CAA87D /* Info.plist */,
+				BB178F3A8CD6EA3F04E4106A /* JPNYTPhotosViewController.h */,
+				A66C05627A102675F4FDBF06 /* JPNYTPhotosViewController.m */,
+				1BC66A06FD9C10DA150CC05D /* JPPasscodeViewController.h */,
+				C330ABA7C0A14CF88D08AC67 /* JPPasscodeViewController.m */,
+				6923E87D7B24AB099FBEBECE /* JPPath.h */,
+				0C2D84FA8728A04721F0B89D /* JPPath.m */,
+				728A7CAA47DD7BF1F8EE9770 /* JPPhoto.h */,
+				EDF4C578BE5CCAFFC052D1A4 /* JPPhoto.m */,
+				FA15F1B20C5ED19DF2CCD367 /* JPPhotoCollectionViewCell.h */,
+				FEA000E047DDE40CE6E09CE2 /* JPPhotoCollectionViewCell.m */,
+				97FC67334898DA2AE53E59F4 /* JPPhotoCollectionViewController.h */,
+				85BA5488B84A3C0A17AFD066 /* JPPhotoCollectionViewController.m */,
+				645D4C0B9DB2F276C9F6BCB0 /* JPPhotoModel.h */,
+				8C0DD46249DB1D479524741E /* JPPhotoModel.m */,
+				24C312C1C1AA068013C9EFDC /* main.m */,
+				9729AE060F032C05F5323506 /* SceneDelegate.h */,
+				1BB5188F7A9E1455B91310B2 /* SceneDelegate.m */,
+				8735F645308B807DB34A56EE /* SettingsVC.h */,
+				AF1178A0B317A50B41B78A89 /* SettingsVC.m */,
+				3D76A665312760200204128A /* ViewController.h */,
+				01DD4AC640B765FCD4C39E2D /* ViewController.m */,
+				9A7540EC05ADA9BC4DFB960B /* Image */,
+				C39F967A01904B9724E41069 /* LaunchScreen.storyboard */,
+				B28BB3024E77D58389E44786 /* Main.storyboard */,
+				53366178B12232FA8A0494FB /* Vendors */,
 			);
 			path = JPPhotoViewer;
 			sourceTree = "<group>";
 		};
-		EE6A03D81CE176A50077B7DF /* Supporting Files */ = {
+		2F89348F2526FAD050E598F0 /* SVProgressHUD */ = {
 			isa = PBXGroup;
 			children = (
-				EE6A03D91CE176A50077B7DF /* main.m */,
+				3E58E743C746309BB86C914F /* SVIndefiniteAnimatedView.h */,
+				25D07FB4907892DEA6183ACC /* SVIndefiniteAnimatedView.m */,
+				B7F4F74C98F86DB1A549CAB3 /* SVProgressAnimatedView.h */,
+				3D4C4C8EA3070390DCFCBF25 /* SVProgressAnimatedView.m */,
+				1273690F69E66EE7B838E4C7 /* SVProgressHUD.bundle */,
+				5E9273F22A932F9DB29B6B79 /* SVProgressHUD.h */,
+				0212617A79268D83CEC492B5 /* SVProgressHUD.m */,
+				D5722F8897C4ED9F6293F771 /* SVRadialGradientLayer.h */,
+				79916B8FD6363D9F07FD07BD /* SVRadialGradientLayer.m */,
 			);
-			name = "Supporting Files";
+			name = SVProgressHUD;
+			path = SVProgressHUD;
 			sourceTree = "<group>";
 		};
-		EEEF0DE41EC3DC89001F4A7B /* Image */ = {
+		53366178B12232FA8A0494FB /* Vendors */ = {
 			isa = PBXGroup;
 			children = (
-				EE4B6D781EC5ABB20034973E /* Nob@2x.png */,
-				EEEF0DE51EC3DC89001F4A7B /* Transparent.png */,
+				A4D9692842AD8E7924A7F96B /* FLAnimatedImage */,
+				AD944871D76ACB37A20D55C0 /* NJKScrollFullScreen */,
+				9C963643DAE60D4915F81D6E /* NYTPhotoViewer */,
+				2F89348F2526FAD050E598F0 /* SVProgressHUD */,
+			);
+			path = Vendors;
+			sourceTree = "<group>";
+		};
+		57D1B8299EB998E1F9432FD0 /* Protocols */ = {
+			isa = PBXGroup;
+			children = (
+				F89ECF7B3EB75A5A7365BF04 /* NYTPhoto.h */,
+				6B46989A0D338881867AAB2E /* NYTPhotoCaptionViewLayoutWidthHinting.h */,
+				6549106C7ADC4E820669291B /* NYTPhotoContainer.h */,
+				38222162E6500B1233E62E65 /* NYTPhotosViewControllerDataSource.h */,
+			);
+			path = Protocols;
+			sourceTree = "<group>";
+		};
+		5A4FDA9FB40AE35A70A5B340 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F82950BD2FBD44A9A9ADF597 /* JPPhotoViewer.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		663192AF3CCCE663E3FCE753 = {
+			isa = PBXGroup;
+			children = (
+				200BF2FD249CBB216EF87B71 /* JPPhotoViewer */,
+				B656C63C5993C8770DEAC87C /* Frameworks */,
+				5A4FDA9FB40AE35A70A5B340 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9A7540EC05ADA9BC4DFB960B /* Image */ = {
+			isa = PBXGroup;
+			children = (
+				06FD31AE58DCA3153F2AC17B /* Nob@2x.png */,
+				6FE8707ED76E52C57E5555A8 /* Transparent.png */,
 			);
 			path = Image;
+			sourceTree = "<group>";
+		};
+		9C963643DAE60D4915F81D6E /* NYTPhotoViewer */ = {
+			isa = PBXGroup;
+			children = (
+				39D76696EC86BF4DDD057CD5 /* NYTPhotoCaptionView.h */,
+				A5EA2FA4FFBDBD2A9B360038 /* NYTPhotoCaptionView.m */,
+				E9B9D98E920DF2D36DCF5192 /* NYTPhotoDismissalInteractionController.h */,
+				50971BEE98D1490A882989F7 /* NYTPhotoDismissalInteractionController.m */,
+				9CEBDA0563A6F60B2358DDDF /* NYTPhotosDataSource.h */,
+				22120F1720DE44E9EF5F8B08 /* NYTPhotosDataSource.m */,
+				B13E0939ED90E37E73FFA5EE /* NYTPhotosOverlayView.h */,
+				8C8173F7217D8715DED41890 /* NYTPhotosOverlayView.m */,
+				B73FEA9130DA14708E47C3B5 /* NYTPhotosViewController.h */,
+				7FAA9A7FAED5C7DD0769AA70 /* NYTPhotosViewController.m */,
+				47830D80E2E0C5A84922312D /* NYTPhotoTransitionAnimator.h */,
+				56A5D59CCE58AAF7EDFACD86 /* NYTPhotoTransitionAnimator.m */,
+				3E49361C8104D0AA7F50B256 /* NYTPhotoTransitionController.h */,
+				41F6997D1952420213685F43 /* NYTPhotoTransitionController.m */,
+				AD868C5035A3629F791BB699 /* NYTPhotoViewController.h */,
+				6D9AFC762F6BE9BD5D2E6648 /* NYTPhotoViewController.m */,
+				07B786B4C11C27BA3E0AB529 /* NYTScalingImageView.h */,
+				C95B883167F597A56C6DD383 /* NYTScalingImageView.m */,
+				57D1B8299EB998E1F9432FD0 /* Protocols */,
+				0453F9F7858DA5F67DEB203D /* Resource Loading */,
+			);
+			name = NYTPhotoViewer;
+			path = NYTPhotoViewer;
+			sourceTree = "<group>";
+		};
+		A4D9692842AD8E7924A7F96B /* FLAnimatedImage */ = {
+			isa = PBXGroup;
+			children = (
+				157B73BD7039A22903090961 /* FLAnimatedImage.h */,
+				9ACF7472E5B4169AC6930E58 /* FLAnimatedImage.m */,
+				B2F6202E090F19B90D11937B /* FLAnimatedImageView.h */,
+				F227944F6981D8A735B50D52 /* FLAnimatedImageView.m */,
+			);
+			name = FLAnimatedImage;
+			path = FLAnimatedImage;
+			sourceTree = "<group>";
+		};
+		AD944871D76ACB37A20D55C0 /* NJKScrollFullScreen */ = {
+			isa = PBXGroup;
+			children = (
+				BC20557AF966F23FBEC11740 /* NJKScrollFullScreen.h */,
+				1BF200BAE22EF57584429477 /* NJKScrollFullScreen.m */,
+				02FA97B71B7C1477ABF30EE5 /* UIViewController+NJKFullScreenSupport.h */,
+				694F8D52A44F2D808430D205 /* UIViewController+NJKFullScreenSupport.m */,
+			);
+			name = NJKScrollFullScreen;
+			path = NJKScrollFullScreen;
+			sourceTree = "<group>";
+		};
+		B656C63C5993C8770DEAC87C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				FFF6476B1C89839A9F32629C /* Security.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		EE6A03D41CE176A50077B7DF /* JPPhotoViewer */ = {
+		069FC93DB0E45E9DD672E5D9 /* JPPhotoViewer */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = EE6A03EC1CE176A50077B7DF /* Build configuration list for PBXNativeTarget "JPPhotoViewer" */;
+			buildConfigurationList = 4EE501DD295D0434E9AA284C /* Build configuration list for PBXNativeTarget "JPPhotoViewer" */;
 			buildPhases = (
-				21A8C22F52D02CB02DFB0171 /* [CP] Check Pods Manifest.lock */,
-				897D1166B2CBD5576E97BBB8 /* [CP] Check Pods Manifest.lock */,
-				EE6A03D11CE176A50077B7DF /* Sources */,
-				EE6A03D21CE176A50077B7DF /* Frameworks */,
-				EE6A03D31CE176A50077B7DF /* Resources */,
-				3DEFBCF4155BF6F40F5C8A42 /* [CP] Copy Pods Resources */,
-				716FD40B1353DFF2C41A33DE /* 📦 Copy Pods Resources */,
+				22640EBFF34D7A5C1D764ED0 /* Sources */,
+				9D5160A5AB4525E7C8EC0B11 /* Resources */,
+				F6423F115CBC6CB06B5FA251 /* Frameworks */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			name = JPPhotoViewer;
+			packageProductDependencies = (
+			);
 			productName = JPPhotoViewer;
-			productReference = EE6A03D51CE176A50077B7DF /* JPPhotoViewer.app */;
+			productReference = F82950BD2FBD44A9A9ADF597 /* JPPhotoViewer.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		EE6A03CD1CE176A50077B7DF /* Project object */ = {
+		5877133C3BC7623D3A57C095 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				LastUpgradeCheck = 0930;
-				ORGANIZATIONNAME = soneru;
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
 				TargetAttributes = {
-					EE6A03D41CE176A50077B7DF = {
-						CreatedOnToolsVersion = 7.3.1;
+					069FC93DB0E45E9DD672E5D9 = {
 						DevelopmentTeam = L897K2C26B;
 					};
 				};
 			};
-			buildConfigurationList = EE6A03D01CE176A50077B7DF /* Build configuration list for PBXProject "JPPhotoViewer" */;
-			compatibilityVersion = "Xcode 3.2";
-			developmentRegion = English;
+			buildConfigurationList = 1F025A3BF9B11C5F6252117B /* Build configuration list for PBXProject "JPPhotoViewer" */;
+			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
-				English,
-				en,
 				Base,
+				en,
 			);
-			mainGroup = EE6A03CC1CE176A50077B7DF;
-			productRefGroup = EE6A03D61CE176A50077B7DF /* Products */;
+			mainGroup = 663192AF3CCCE663E3FCE753;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5A4FDA9FB40AE35A70A5B340 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				EE6A03D41CE176A50077B7DF /* JPPhotoViewer */,
+				069FC93DB0E45E9DD672E5D9 /* JPPhotoViewer */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		EE6A03D31CE176A50077B7DF /* Resources */ = {
+		9D5160A5AB4525E7C8EC0B11 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				EE4B6D791EC5ABB20034973E /* Nob@2x.png in Resources */,
-				EE6A03E81CE176A50077B7DF /* LaunchScreen.storyboard in Resources */,
-				EE6A03E51CE176A50077B7DF /* Assets.xcassets in Resources */,
-				EEEF0DE61EC3DC89001F4A7B /* Transparent.png in Resources */,
-				EE38A25B1EA9988300551898 /* CollectionHeader.xib in Resources */,
-				EE6A03E31CE176A50077B7DF /* Main.storyboard in Resources */,
+				3A11FE778223DE416AD95DE0 /* Assets.xcassets in Resources */,
+				C3B6A706E2BF3DF200BF19A3 /* CollectionHeader.xib in Resources */,
+				553E257CAF53D098F9252410 /* LaunchScreen.storyboard in Resources */,
+				25A2244D531A4179CFA2A6AF /* Main.storyboard in Resources */,
+				83EC4167B0155585BB668ACD /* Nob@2x.png in Resources */,
+				F3C23B6811B5DABE044F9728 /* SVProgressHUD.bundle in Resources */,
+				C1695DC920C398149EE88F7F /* Transparent.png in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
-/* Begin PBXShellScriptBuildPhase section */
-		21A8C22F52D02CB02DFB0171 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-JPPhotoViewer-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		3DEFBCF4155BF6F40F5C8A42 /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-JPPhotoViewer/Pods-JPPhotoViewer-resources.sh",
-				"${PODS_CONFIGURATION_BUILD_DIR}/NYTPhotoViewer/NYTPhotoViewer.bundle",
-				"${PODS_ROOT}/SSKeychain/Support/SSKeychain.bundle",
-				"${PODS_ROOT}/SVProgressHUD/SVProgressHUD/SVProgressHUD.bundle",
-			);
-			name = "[CP] Copy Pods Resources";
-			outputPaths = (
-				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/NYTPhotoViewer.bundle",
-				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/SSKeychain.bundle",
-				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/SVProgressHUD.bundle",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-JPPhotoViewer/Pods-JPPhotoViewer-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		716FD40B1353DFF2C41A33DE /* 📦 Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-			);
-			name = "📦 Copy Pods Resources";
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-JPPhotoViewer/Pods-JPPhotoViewer-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		897D1166B2CBD5576E97BBB8 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_ROOT}/../Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [[ $? != 0 ]] ; then\n    cat << EOM\nerror: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\nEOM\n    exit 1\nfi\n";
-			showEnvVarsInLog = 0;
-		};
-/* End PBXShellScriptBuildPhase section */
-
 /* Begin PBXSourcesBuildPhase section */
-		EE6A03D11CE176A50077B7DF /* Sources */ = {
+		22640EBFF34D7A5C1D764ED0 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				EEA912BC1D1666CA007FC163 /* JPPhotoCollectionViewCell.m in Sources */,
-				EE6A03E01CE176A50077B7DF /* ViewController.m in Sources */,
-				EE2B63851CF7605300B6E33A /* SettingsVC.m in Sources */,
-				EE38A25E1EA998F600551898 /* CollectionReusableHeaderView.m in Sources */,
-				EE58AC4C1CE1ADAB00990B55 /* CHTCollectionViewWaterfallLayout.m in Sources */,
-				EE9DF31A1DB9CE6E0007AE6C /* JPPath.m in Sources */,
-				EE58AC471CE1ADA000990B55 /* JPPhotoModel.m in Sources */,
-				EE58AC4D1CE1ADAB00990B55 /* JPPhoto.m in Sources */,
-				EE58AC461CE1ADA000990B55 /* JPPhotoCollectionViewController.m in Sources */,
-				EE6A03DD1CE176A50077B7DF /* AppDelegate.m in Sources */,
-				EE6A03DA1CE176A50077B7DF /* main.m in Sources */,
-				EE4E42A01EAAFCA90036372C /* JPNYTPhotosViewController.m in Sources */,
+				75AB76891E31855F7C45932E /* AppDelegate.m in Sources */,
+				8D53E0AF65BB7D729C4FF854 /* CHTCollectionViewWaterfallLayout.m in Sources */,
+				DBB1614A07E21E4A0D266D71 /* CollectionReusableHeaderView.m in Sources */,
+				A8168019D9581649722D3E29 /* FLAnimatedImage.m in Sources */,
+				6A7E787A5A8AD389F614B756 /* FLAnimatedImageView.m in Sources */,
+				E9A902C4ECFBF37445EB6D1B /* JPNYTPhotosViewController.m in Sources */,
+				F6B2E292A238F44A712033DB /* JPPasscodeViewController.m in Sources */,
+				3C1F24385FD59386934DA0D6 /* JPPath.m in Sources */,
+				A9FCB5F08C0DED62DC515119 /* JPPhoto.m in Sources */,
+				F243B34EB8BD0E21C392A06A /* JPPhotoCollectionViewCell.m in Sources */,
+				799E0FC544FEEE68F57AA3BF /* JPPhotoCollectionViewController.m in Sources */,
+				AB6F471E73F0ED0EA9C844F9 /* JPPhotoModel.m in Sources */,
+				573EE4A3B4754FF67F0A0E1A /* NJKScrollFullScreen.m in Sources */,
+				FA1B7433F9B410B422E21052 /* NSBundle+NYTPhotoViewer.m in Sources */,
+				2A729836F69762104BE55228 /* NYTPhotoCaptionView.m in Sources */,
+				F2E8B6EB45938299827FF106 /* NYTPhotoDismissalInteractionController.m in Sources */,
+				4C6533AC4382115BEC19645E /* NYTPhotoTransitionAnimator.m in Sources */,
+				40FBFB7D9356A9AF8BDE2919 /* NYTPhotoTransitionController.m in Sources */,
+				6888FCAAF6C6C94BB9A2DCFD /* NYTPhotoViewController.m in Sources */,
+				CD3D7E908D7C211A6A37E839 /* NYTPhotosDataSource.m in Sources */,
+				F61FC49CB7F3165FC3B04C99 /* NYTPhotosOverlayView.m in Sources */,
+				4E978F5D56F760414554DAB8 /* NYTPhotosViewController.m in Sources */,
+				4C933510FF6EEDBE8E86DD8E /* NYTScalingImageView.m in Sources */,
+				9DC3C2DB2D7605892FCE961A /* SVIndefiniteAnimatedView.m in Sources */,
+				EEA71D345260E302A30B5BC5 /* SVProgressAnimatedView.m in Sources */,
+				D1134F9703667596CC9FBFC7 /* SVProgressHUD.m in Sources */,
+				7C54F01D423703E747B0B7AC /* SVRadialGradientLayer.m in Sources */,
+				23185FE78B5515040C7EBA5B /* SceneDelegate.m in Sources */,
+				4580A70D5B7E72A345E28482 /* SettingsVC.m in Sources */,
+				EA7F11DB9FAF20E85D111169 /* UIViewController+NJKFullScreenSupport.m in Sources */,
+				BBBFC82666448D0D08094436 /* ViewController.m in Sources */,
+				49523BD31C6C0E1773494875 /* main.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXVariantGroup section */
-		EE6A03E11CE176A50077B7DF /* Main.storyboard */ = {
+		B28BB3024E77D58389E44786 /* Main.storyboard */ = {
 			isa = PBXVariantGroup;
 			children = (
-				EE6A03E21CE176A50077B7DF /* Base */,
+				92181922C8A385DF568E1BE6 /* Base */,
 			);
 			name = Main.storyboard;
 			sourceTree = "<group>";
 		};
-		EE6A03E61CE176A50077B7DF /* LaunchScreen.storyboard */ = {
+		C39F967A01904B9724E41069 /* LaunchScreen.storyboard */ = {
 			isa = PBXVariantGroup;
 			children = (
-				EE6A03E71CE176A50077B7DF /* Base */,
+				A6C92600E5AD4F4F736D6506 /* Base */,
 			);
 			name = LaunchScreen.storyboard;
 			sourceTree = "<group>";
@@ -366,21 +450,24 @@
 /* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
-		EE6A03EA1CE176A50077B7DF /* Debug */ = {
+		1F9AF00918359F11A7493D8B /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
 				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
 				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
 				CLANG_WARN_BOOL_CONVERSION = YES;
 				CLANG_WARN_COMMA = YES;
 				CLANG_WARN_CONSTANT_CONVERSION = YES;
 				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
 				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
 				CLANG_WARN_EMPTY_BODY = YES;
 				CLANG_WARN_ENUM_CONVERSION = YES;
 				CLANG_WARN_INFINITE_RECURSION = YES;
@@ -389,67 +476,13 @@
 				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
 				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
 				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
 				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
 				CLANG_WARN_STRICT_PROTOTYPES = YES;
 				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
-				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = dwarf;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_TESTABILITY = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu99;
-				GCC_DYNAMIC_NO_PIC = NO;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_OPTIMIZATION_LEVEL = 0;
-				GCC_PREPROCESSOR_DEFINITIONS = (
-					"DEBUG=1",
-					"$(inherited)",
-				);
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 9.3;
-				MTL_ENABLE_DEBUG_INFO = YES;
-				ONLY_ACTIVE_ARCH = YES;
-				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		EE6A03EB1CE176A50077B7DF /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
-				CLANG_CXX_LIBRARY = "libc++";
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
@@ -462,62 +495,150 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 9.3;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
 		};
-		EE6A03ED1CE176A50077B7DF /* Debug */ = {
+		45D46D37EE9CC8DAA2A717CD /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 33B8621531949CA448CEDEE7 /* Pods-JPPhotoViewer.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
 				DEVELOPMENT_TEAM = L897K2C26B;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/JPPhotoViewer/Vendors/SVProgressHUD",
+					"$(SRCROOT)/JPPhotoViewer/Vendors/NJKScrollFullScreen",
+					"$(SRCROOT)/JPPhotoViewer/Vendors/FLAnimatedImage",
+					"$(SRCROOT)/JPPhotoViewer/Vendors/NYTPhotoViewer",
+					"$(SRCROOT)/JPPhotoViewer/Vendors/NYTPhotoViewer/Protocols",
+					"$(SRCROOT)/JPPhotoViewer/Vendors/NYTPhotoViewer/Resource Loading",
+				);
 				INFOPLIST_FILE = JPPhotoViewer/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = com.soneru.JPPhotoViewer;
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
-		EE6A03EE1CE176A50077B7DF /* Release */ = {
+		B1D72AC0D98237D5D5E10C79 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 85271CD2D8A2F184C05DCA4B /* Pods-JPPhotoViewer.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C7A6131FF65B07821B077456 /* Release */ = {
+			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
 				DEVELOPMENT_TEAM = L897K2C26B;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/JPPhotoViewer/Vendors/SVProgressHUD",
+					"$(SRCROOT)/JPPhotoViewer/Vendors/NJKScrollFullScreen",
+					"$(SRCROOT)/JPPhotoViewer/Vendors/FLAnimatedImage",
+					"$(SRCROOT)/JPPhotoViewer/Vendors/NYTPhotoViewer",
+					"$(SRCROOT)/JPPhotoViewer/Vendors/NYTPhotoViewer/Protocols",
+					"$(SRCROOT)/JPPhotoViewer/Vendors/NYTPhotoViewer/Resource Loading",
+				);
 				INFOPLIST_FILE = JPPhotoViewer/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = com.soneru.JPPhotoViewer;
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		EE6A03D01CE176A50077B7DF /* Build configuration list for PBXProject "JPPhotoViewer" */ = {
+		1F025A3BF9B11C5F6252117B /* Build configuration list for PBXProject "JPPhotoViewer" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				EE6A03EA1CE176A50077B7DF /* Debug */,
-				EE6A03EB1CE176A50077B7DF /* Release */,
+				B1D72AC0D98237D5D5E10C79 /* Debug */,
+				1F9AF00918359F11A7493D8B /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
-		EE6A03EC1CE176A50077B7DF /* Build configuration list for PBXNativeTarget "JPPhotoViewer" */ = {
+		4EE501DD295D0434E9AA284C /* Build configuration list for PBXNativeTarget "JPPhotoViewer" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				EE6A03ED1CE176A50077B7DF /* Debug */,
-				EE6A03EE1CE176A50077B7DF /* Release */,
+				45D46D37EE9CC8DAA2A717CD /* Debug */,
+				C7A6131FF65B07821B077456 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = EE6A03CD1CE176A50077B7DF /* Project object */;
+	rootObject = 5877133C3BC7623D3A57C095 /* Project object */;
 }

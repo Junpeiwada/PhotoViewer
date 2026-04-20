@@ -6,7 +6,7 @@
 //  Copyright © 2017年 soneru. All rights reserved.
 //
 
-#import <NYTPhotoViewer/NYTPhotosViewController.h>
+#import "NYTPhotosViewController.h"
 
 @interface JPNYTPhotosViewController : NYTPhotosViewController
 

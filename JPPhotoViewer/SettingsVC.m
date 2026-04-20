@@ -9,7 +9,7 @@
 #import "SettingsVC.h"
 #import "JPPhoto.h"
 #import "JPPhotoModel.h"
-#import <SVProgressHUD.h>
+#import "SVProgressHUD.h"
 
 @interface SettingsVC ()
 @property (weak, nonatomic) IBOutlet UISwitch *useLockSwitch;

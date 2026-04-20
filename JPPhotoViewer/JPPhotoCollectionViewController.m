@@ -11,21 +11,18 @@
 #import "JPPhotoModel.h"
 #import "JPPhoto.h"
 #import <Photos/Photos.h>
-#import <NYTPhotoViewer/NYTPhotosViewController.h>
+#import "NYTPhotosViewController.h"
 #import <AVFoundation/AVFoundation.h>
 #import "CHTCollectionViewWaterfallLayout.h"
 #import "JPPhotoCollectionViewCell.h"
-#import "NJKScrollFullScreen.h"
-#import "UIViewController+NJKFullScreenSupport.h"
 #import "CollectionReusableHeaderView.h"
 #import "JPNYTPhotosViewController.h"
 #import "ViewController.h"
-@interface JPPhotoCollectionViewController () <NYTPhotosViewControllerDelegate,CHTCollectionViewDelegateWaterfallLayout,NJKScrollFullscreenDelegate>
+@interface JPPhotoCollectionViewController () <NYTPhotosViewControllerDelegate,CHTCollectionViewDelegateWaterfallLayout>
 @property (weak, nonatomic) IBOutlet UISlider *gridSizeSlider;
 @property (weak, nonatomic) IBOutlet UIStepper *columnCountStepper;
 @property (nonatomic) UISlider *slider;
 @property (nonatomic) NSInteger columnCount;
-@property (nonatomic) NJKScrollFullScreen *scrollProxy;
 @end
 
 
@@ -69,12 +66,12 @@ static NSString * const reuseIdentifier = @"PhotoCell";
     longPressRecognizer.minimumPressDuration = 0.5;
     [self.collectionView addGestureRecognizer:longPressRecognizer];
     
-    // NJKScrollFullScreenの生成
-    self.scrollProxy = [[NJKScrollFullScreen alloc] initWithForwardTarget:self];
-    self.collectionView.delegate = (id)self.scrollProxy;
-    self.scrollProxy.delegate = self;
-    
-    
+    // スクロールでナビゲーションバーを自動表示/非表示
+    self.navigationController.hidesBarsOnSwipe = YES;
+    self.edgesForExtendedLayout = UIRectEdgeNone;
+    self.collectionView.contentInsetAdjustmentBehavior = UIScrollViewContentInsetAdjustmentNever;
+
+
     // レイアウトのパラメータ設定
     CHTCollectionViewWaterfallLayout *t = (CHTCollectionViewWaterfallLayout * )self.collectionViewLayout;
     t.columnCount = self.columnCount;
@@ -146,10 +143,7 @@ static NSString * const reuseIdentifier = @"PhotoCell";
         
     });
     
-    // ナビゲーションを隠す
-    if ([self.collectionView contentOffset].y == 0){
-        [self hideNavigationBarAfterDuration];
-    }
+
 }
 
 
@@ -249,13 +243,12 @@ static NSString * const reuseIdentifier = @"PhotoCell";
     
     self.navigationController.navigationBar.barTintColor = [UIColor whiteColor];
     self.navigationController.navigationBar.backgroundColor = [UIColor whiteColor];
-    
-    [self hideNavigationBar:YES];
+    self.navigationController.hidesBarsOnSwipe = YES;
     [super viewWillAppear:animated];
 }
 -(void)viewWillDisappear:(BOOL)animated{
-//    self.allPhotos = nil;
-//    self.photoSections = nil;
+    self.navigationController.hidesBarsOnSwipe = NO;
+    [self.navigationController setNavigationBarHidden:NO animated:animated];
     [super viewWillDisappear:animated];
 }
 -(void)viewDidDisappear:(BOOL)animated{
@@ -263,14 +256,6 @@ static NSString * const reuseIdentifier = @"PhotoCell";
     [super viewDidDisappear:animated];
 }
 
--(void)hideNavigationBarAfterDuration{
-    // NavigationBarを非表示にする
-    double delayInSeconds = 1.0;
-    dispatch_time_t popTime = dispatch_time(DISPATCH_TIME_NOW, (int64_t)(delayInSeconds * NSEC_PER_SEC));
-    dispatch_after(popTime, dispatch_get_main_queue(), ^(void){
-        [self hideNavigationBar:YES];
-    });
-}
 
 - (IBAction)didCloseView:(id)sender {
     [self.navigationController popViewControllerAnimated:YES];
@@ -404,6 +389,7 @@ static NSString * const reuseIdentifier = @"PhotoCell";
 }
 
 #pragma mark collection view cell paddings
+
 - (CGFloat)collectionView:(UICollectionView *)collectionView layout:(UICollectionViewLayout*)collectionViewLayout minimumInteritemSpacingForSectionAtIndex:(NSInteger)section
 {
     return 2.0f;
@@ -619,29 +605,5 @@ static NSString * const reuseIdentifier = @"PhotoCell";
     }];
 }
 
-#pragma mark NJKScrollFullScreen のデリゲート
-- (void)scrollFullScreen:(NJKScrollFullScreen *)proxy scrollViewDidScrollUp:(CGFloat)deltaY
-{
-    [self moveNavigationBar:deltaY animated:YES];
-    [self moveToolbar:-deltaY animated:YES];
-}
-
-- (void)scrollFullScreen:(NJKScrollFullScreen *)proxy scrollViewDidScrollDown:(CGFloat)deltaY
-{
-    [self moveNavigationBar:deltaY animated:YES];
-    [self moveToolbar:-deltaY animated:YES];
-}
-
-- (void)scrollFullScreenScrollViewDidEndDraggingScrollUp:(NJKScrollFullScreen *)proxy
-{
-    [self hideNavigationBar:YES];
-    [self hideToolbar:YES];
-}
-
-- (void)scrollFullScreenScrollViewDidEndDraggingScrollDown:(NJKScrollFullScreen *)proxy
-{
-    [self showNavigationBar:YES];
-    [self showToolbar:YES];
-}
 
 @end

@@ -7,11 +7,11 @@
 //
 
 #import "JPPhotoModel.h"
-#import <NYTPhotoViewer/NYTPhotosViewController.h>
+#import "NYTPhotosViewController.h"
 #import <ImageIO/ImageIO.h>
 #import "JPPhoto.h"
 #import "JPPath.h"
-#import <SVProgressHUD.h>
+#import "SVProgressHUD.h"
 
 @implementation JPPhotoModel
 

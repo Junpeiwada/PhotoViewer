@@ -1,0 +1,53 @@
+name: JPPhotoViewer
+options:
+  bundleIdPrefix: com.soneru
+  deploymentTarget:
+    iOS: "12.0"
+  xcodeVersion: "15"
+
+settings:
+  base:
+    TARGETED_DEVICE_FAMILY: "1,2"
+    CLANG_ENABLE_OBJC_ARC: YES
+    CLANG_ENABLE_MODULES: YES
+    GCC_C_LANGUAGE_STANDARD: gnu99
+    CLANG_CXX_LANGUAGE_STANDARD: "gnu++0x"
+    CLANG_CXX_LIBRARY: "libc++"
+
+targets:
+  JPPhotoViewer:
+    type: application
+    platform: iOS
+    deploymentTarget: "12.0"
+    sources:
+      - path: JPPhotoViewer
+        excludes:
+          - "Vendors/**"
+      - path: JPPhotoViewer/Vendors/SVProgressHUD
+        name: SVProgressHUD
+        createIntermediateGroups: true
+      - path: JPPhotoViewer/Vendors/NJKScrollFullScreen
+        name: NJKScrollFullScreen
+        createIntermediateGroups: true
+      - path: JPPhotoViewer/Vendors/FLAnimatedImage
+        name: FLAnimatedImage
+        createIntermediateGroups: true
+      - path: JPPhotoViewer/Vendors/NYTPhotoViewer
+        name: NYTPhotoViewer
+        createIntermediateGroups: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.soneru.JPPhotoViewer
+        INFOPLIST_FILE: JPPhotoViewer/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/Frameworks"
+        DEVELOPMENT_TEAM: L897K2C26B
+        HEADER_SEARCH_PATHS:
+          - "$(SRCROOT)/JPPhotoViewer/Vendors/SVProgressHUD"
+          - "$(SRCROOT)/JPPhotoViewer/Vendors/NJKScrollFullScreen"
+          - "$(SRCROOT)/JPPhotoViewer/Vendors/FLAnimatedImage"
+          - "$(SRCROOT)/JPPhotoViewer/Vendors/NYTPhotoViewer"
+          - "$(SRCROOT)/JPPhotoViewer/Vendors/NYTPhotoViewer/Protocols"
+          - "$(SRCROOT)/JPPhotoViewer/Vendors/NYTPhotoViewer/Resource Loading"
+    dependencies:
+      - sdk: Security.framework

@@ -12,7 +12,7 @@
 #import "JPPhotoModel.h"
 #import "JPPhotoCollectionViewController.h"
 #import "JPPath.h"
-#import <SVProgressHUD.h>
+#import "SVProgressHUD.h"
 
 @interface ViewController ()
 @property (weak, nonatomic) IBOutlet UIButton *imageButton;
